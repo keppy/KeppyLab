@@ -42,14 +42,22 @@
   {% else %}
     {% set social_description = config.site_description %}
   {% endif %}
+  {# Posts may set `image` (path from the site root) to get a large link preview. #}
+  {% if page and page.meta and page.meta.image %}
+    {% set social_image = config.site_url ~ page.meta.image %}
+    {% set social_card = "summary_large_image" %}
+  {% else %}
+    {% set social_image = "https://www.keppylab.com/assets/KeppyLab.png" %}
+    {% set social_card = "summary" %}
+  {% endif %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name }}">
   <meta property="og:title" content="{{ social_title }}">
   <meta property="og:description" content="{{ social_description }}">
   <meta property="og:url" content="{{ page.canonical_url if page else config.site_url }}">
-  <meta property="og:image" content="https://www.keppylab.com/assets/KeppyLab.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="{{ social_image }}">
+  <meta name="twitter:card" content="{{ social_card }}">
   <meta name="twitter:title" content="{{ social_title }}">
   <meta name="twitter:description" content="{{ social_description }}">
-  <meta name="twitter:image" content="https://www.keppylab.com/assets/KeppyLab.png">
+  <meta name="twitter:image" content="{{ social_image }}">
 {% endblock %}

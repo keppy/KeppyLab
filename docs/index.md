@@ -84,6 +84,7 @@ hide:
 
 Recent writings on evals, fine-tuning, and shipping AI before it's ready:
 
+- [One 3D world, on a Game Boy Advance and in your browser](blog/2026/12/23/one-3d-world-on-a-game-boy-advance-and-in-your-browser/)
 - [banking77 canary: 87.2% pass, two dead runs, one false alarm](blog/2026/09/21/banking77-canary-872-pass-two-dead-runs-one-false-alarm/)
 - [Your agent eval is lying to you](blog/2026/07/28/your-agent-eval-is-lying-to-you-4750-is-not-94/)
 - [Fine-tuning Pythia](blog/2023/06/24/fine-tuning-pythia-by-hand-and-calculating-ppl/)

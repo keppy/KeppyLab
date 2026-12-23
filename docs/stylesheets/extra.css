@@ -1143,3 +1143,22 @@ body:has(.kl-hero-lead) .md-content__inner > h1:first-child {
 .md-typeset a.kl-star-button:hover {
   background: var(--kl-wash);
 }
+
+/* "keppy's thoughts": a first-person aside inside a post. */
+.md-typeset .kl-thoughts {
+  margin: 2.5rem 0;
+  padding: 1.25rem 1.4rem;
+  border: 1px dashed var(--kl-border);
+  border-left: 3px solid var(--kl-violet);
+  background: var(--kl-wash);
+}
+
+.md-typeset .kl-thoughts blockquote {
+  margin: 0.6rem 0 0;
+  padding: 0;
+  border: 0;
+  color: var(--kl-ink);
+  font-family: "Instrument Serif", "Georgia", serif;
+  font-size: 1.15rem;
+  line-height: 1.5;
+}

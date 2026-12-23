@@ -23,13 +23,13 @@ hide:
 </section>
 
 <section class="kl-video-feature">
-  <a href="blog/2026/09/21/banking77-canary-872-pass-two-dead-runs-one-false-alarm/">
-    <img class="kl-video-thumb" src="https://i.ytimg.com/vi/ozWITnaJtf4/hqdefault.jpg" alt="Fine-tuning an encoder and getting a go/no-go verdict — thomas + gonogo" loading="lazy">
+  <a href="blog/2026/12/23/one-3d-world-on-a-game-boy-advance-and-in-your-browser/">
+    <img class="kl-video-thumb" src="blog/images/blackbook-browser.png" alt="A brick courtyard at dusk with a teal idol, rendered by the engine in the browser">
     <span class="kl-video-copy">
-      <span class="kl-eyebrow">latest from the bench · 40:33</span>
-      <strong>Fine-tuning an encoder and getting a go/no-go verdict</strong>
-      <span class="kl-video-meta">thomas + gonogo worked live on a Modal L4: a dispatch that died, a stale volume snapshot, and a scorer bug that scored the fresh model 0.0% — then 87.2% against a 95% target and an operating point at 0.91. The verdict lands at 38:54; the live demo starts at 37:16.</span>
-      <span class="kl-video-cta">watch it, and read the writeup</span>
+      <span class="kl-eyebrow">latest from the bench · playable demo</span>
+      <strong>One 3D world, on a Game Boy Advance and in your browser</strong>
+      <span class="kl-video-meta">A software renderer built from low-level principles: no GPU, no floats, a 77 KB ROM. The inner loops are written once, become ARM machine code or native code, and fail the build if they go over their cycle budget.</span>
+      <span class="kl-video-cta">read the writeup, and walk around in it</span>
     </span>
   </a>
 </section>
